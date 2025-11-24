@@ -1,62 +1,29 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html>
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>생활 루틴 퀘스트 - RPG UI</title>
-<style>
-@font-face {
-    font-family: 'Paperozi';
-    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-4Regular.woff2') format('woff2');
-    font-weight: 400;
-    font-display: swap;
-}
-/* 기본 레이아웃 */
-body {
-font-family: 'Paperozi', "Malgun Gothic", sans-serif; 
-    
-    background: linear-gradient(180deg, #f4f6fb, #ffffff);
-    margin: 0;
-    box-sizing: border-box;
-}
+<meta charset="UTF-8">
+<title>구구단</title>
 
+</head>
 
+<body>
+  <h3>구구단</h3>
 
-
-
-.icon-btn {
-    width: 44px;
-    height: 44px;
-    border-radius: 50%;
-    border: none;
-    background: #3f51b5;
-    color: #fff;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    font-size: 20px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
-    transition: background-color 0.2s, transform 0.1s;
-}
-
-.icon-btn:hover {
-    background-color: #303f9f;
-}
-
-.icon-btn:active {
-    transform: translateY(1px);
-    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
-}
-
-/* 관리자용 투명 버튼은 기존 스타일 유지 (덮어쓰기 X) */
-#totalResetBtn[style*="opacity:0"],
-#resetBtn[style*="opacity:0"] {
-    background: #fff;
-    /* 기본 흰색 배경 유지 (다른 icon-btn과 구분) */
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
-    border-radius: 8px;
-    /* 원래 모양 유지 */
-}
-
-
+  <script>
+	let sum = 0;
+	for (let n =2 ; n <=100; n++) {
+		let check = true;
+		
+	for(let d = 2; n>d; d++) {
+		if(n % d == 0) {
+			check = false;
+			break;		
+		}
+	}
+	if (check == false) continue;
+	sum += n;
+	}
+	document.write("결과:", sum);
+  </script>
+</body>
+</html>
